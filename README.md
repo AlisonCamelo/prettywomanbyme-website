@@ -20,7 +20,7 @@ Pretty Woman by Me is my micropigmentation business in Madrid: permanent makeup 
 | **Bilingual website (ES/EN)** | Services, before/after, FAQs and aftercare, in Spanish and English |
 | **Booking assistant** | A guided chat that asks for service, area of Madrid and health precautions, then opens WhatsApp with a pre-filled summary or the online calendar. Health answers live only in the browser, nothing is stored |
 | **Local SEO** | Pre-rendered pages per area (Pozuelo, Retiro, Salamanca), Schema.org data, geotags, sitemap and one clear brand name everywhere |
-| **Google Business Profile** | Verified profile showing the home-service area, without a public street address |
+| **Google Business Profile** | Profile set up as a home-service business, without a public street address |
 | **Continuous improvements** | Copy without technical jargon or promises, removed outdated prices and the physical studio when the business moved to home service |
 
 ## My role
